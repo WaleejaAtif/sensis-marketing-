@@ -13,8 +13,9 @@ import {
 } from "lucide-react";
 import PageHeader from "../components/layout/PageHeader";
 
-const API_URL =
-  import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL = import.meta.env.DEV
+  ? "http://localhost:5000"
+  : "";
 
 const serviceOptions = [
   "Creative / Designing & Printing",
