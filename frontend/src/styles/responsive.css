@@ -1,0 +1,185 @@
+/* TABLETS & SMALL LAPTOPS */
+@media (max-width: 992px) {
+  :root {
+    --section-space: 76px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .hero-layout {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-side-pills {
+    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .intro-grid,
+  .vision-grid,
+  .about-intro-grid,
+  .mission-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .services-grid,
+  .clients-grid,
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .strategy-grid-2col {
+    grid-template-columns: 1fr;
+  }
+  
+  .features-grid,
+  .department-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE & PHABLETS */
+@media (max-width: 768px) {
+  :root {
+    --section-space: 60px;
+  }
+
+  .navbar {
+    height: 74px;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 74px;
+    left: 0;
+    width: 100%;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 24px 5%;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.65);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-link {
+    font-size: 15px;
+    padding: 4px 0;
+  }
+
+  .nav-link.active-link::after {
+    bottom: 0;
+  }
+
+  .nav-cta {
+    width: fit-content;
+  }
+
+  .hero {
+    min-height: 620px;
+    padding: 36px 0 32px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero-bottom-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 38px;
+  }
+
+  .intro-image img,
+  .vision-image img {
+    height: 340px;
+  }
+
+  .experience-card {
+    right: 12px;
+    bottom: 14px;
+    padding: 16px 20px;
+  }
+
+  .section-heading-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .page-header {
+    padding: 76px 0 64px;
+  }
+
+  .service-card {
+    padding: 22px;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .services-grid,
+  .team-grid,
+  .features-grid,
+  .clients-grid,
+  .department-grid,
+  .intro-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title h2,
+  .vision-content h2,
+  .mission-content h2,
+  .contact-info h2 {
+    font-size: 28px;
+  }
+
+  .contact-form {
+    padding: 22px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 56px 0 40px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cta-section {
+    padding: 68px 0;
+  }
+}

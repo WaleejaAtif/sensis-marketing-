@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap');
+
+:root {
+  /* Core Theme Palette (Dark Abyss Teal, Electric Cyan & Amber Gold) */
+  --bg-base: #061012;          /* Deep Abyss Teal / Off-Black */
+  --bg-surface: #0b191c;       /* Elevated Card Surface */
+  --bg-surface-alt: #102327;   /* Subtle Hover / Elevated Surface */
+
+  --accent-red: #2de8f4;       /* Electric Cyan - Primary Accent / CTA */
+  --accent-crimson: #00b8c4;   /* Deep Cyan - Gradient Stop / Secondary */
+  --accent-gold: #ffc42e;      /* Warm Amber Gold - Highlight / Trust Indicator */
+
+  --text-main: #f4fafa;        /* Crisp Ice-White - Main Typography */
+  --text-muted: #9eb3b7;       /* Secondary Body Text */
+  --text-dim: #5d7377;         /* Captions / Subtle Metadata */
+
+  --border-subtle: rgba(45, 232, 244, 0.14);
+  --gradient-crimson: linear-gradient(135deg, #0c3b42 0%, #00b8c4 100%);
+
+  /* Typography & Layout */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --container: 1200px;
+  --section-space: 100px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
